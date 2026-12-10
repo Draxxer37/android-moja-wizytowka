@@ -1,12 +1,12 @@
 fun main() {
     // dane ucznia
-    val studentName: String = "Kuba"
-    val major: String = "Technik programista"
-    var studentClass: String = "2A"
+    val studentName: String = "Piotr"
+    val major: String = "Technik bezrobotny informatyk"
+    var studentClass: String = "4Ta"
     var completedModules: Int = 1
 
     // zmiana wartosci es
-    studentClass = "2B"
+    studentClass = "4Ti"
     completedModules += 1
 
     println("=== Profil ucznia ===")
