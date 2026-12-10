@@ -5,7 +5,7 @@ fun main() {
     var studentClass: String = "2A"
     var completedModules: Int = 1
 
-    // zmiana wartosci
+    // zmiana wartosci es
     studentClass = "2B"
     completedModules += 1
 
