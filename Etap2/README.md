@@ -28,6 +28,6 @@ Wymagany jest Android SDK; w razie potrzeby wskaż jego lokalizację w `local.pr
 
 ## Zrzut ekranu
 
-Zrzut uruchomionej aplikacji znajduje się w `screenshots/moja-klasa-emulator.png`.
+Zrzut uruchomionej aplikacji znajduje się w `screenshots/moja-klasa-emulatol.png`.
 
 Dane szkoły i klasy w ekranie są przykładowe i można je zmienić w `app/src/main/java/pl/draxxer/mojaklasa/MainActivity.kt`.
