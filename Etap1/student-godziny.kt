@@ -1,3 +1,5 @@
+@file:JvmName("StudentGodziny")
+
 fun main() {
     // dane ucznia
     val studentName: String = "Piotr"
